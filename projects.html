@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Projects | Student Skill Hub</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="index.html"
+      >
+        <span class="brand-mark">🎓</span>
+        <span>
+          <strong>Student Skill Hub</strong>
+          <small>Showcase Your Skills</small>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        aria-label="Open navigation"
+      >
+        ☰
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="skills.html">Skills</a>
+        <a
+          class="active"
+          href="projects.html"
+        >
+          Projects
+        </a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a
+          class="nav-cta"
+          href="join.html"
+        >
+          ＋ Join Us
+        </a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Ideas in motion</p>
+        <h1>Student Projects</h1>
+        <p>Browse practical work built by students across disciplines.</p>
+      </section>
+      <section class="content-section shell">
+        <div
+          class="filter-row"
+          data-filter-group="projects"
+        >
+          <button
+            class="filter-button active"
+            data-filter="all"
+          >
+            All
+          </button>
+          <button
+            class="filter-button"
+            data-filter="web"
+          >
+            Web Development
+          </button>
+          <button
+            class="filter-button"
+            data-filter="ai"
+          >
+            Artificial Intelligence
+          </button>
+          <button
+            class="filter-button"
+            data-filter="ml"
+          >
+            Machine Learning
+          </button>
+          <button
+            class="filter-button"
+            data-filter="data"
+          >
+            Data Science
+          </button>
+          <button
+            class="filter-button"
+            data-filter="mobile"
+          >
+            Mobile App
+          </button>
+        </div>
+        <div class="project-grid four filter-items">
+          <article
+            class="project-card filter-item"
+            data-category="web"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=80"
+              alt="Code editor"
+            />
+            <div class="project-body">
+              <h3>Online Compiler</h3>
+              <p>
+                A web-based IDE to write, compile and run code in multiple
+                languages.
+              </p>
+              <div class="card-footer">
+                <span class="category">Web Development</span>
+              </div>
+              <button
+                class="button small primary detail-trigger"
+                data-title="Online Compiler"
+                data-detail="Student team: Arun, Divya. Status: Active prototype. Features include editor tabs, language selection, and a focused output panel."
+              >
+                View Details
+              </button>
+            </div>
+          </article>
+          <article
+            class="project-card filter-item"
+            data-category="ai"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=700&q=80"
+              alt="AI robot"
+            />
+            <div class="project-body">
+              <h3>AI Chatbot</h3>
+              <p>An intelligent chatbot using NLP to answer user queries.</p>
+              <div class="card-footer">
+                <span class="category green">Artificial Intelligence</span>
+              </div>
+              <button
+                class="button small primary detail-trigger"
+                data-title="AI Chatbot"
+                data-detail="Student team: Priya, Meena. Status: Research build. Features include intent recognition and natural language responses."
+              >
+                View Details
+              </button>
+            </div>
+          </article>
+          <article
+            class="project-card filter-item"
+            data-category="ml"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=700&q=80"
+              alt="Analytics team"
+            />
+            <div class="project-body">
+              <h3>Smart Attendance System</h3>
+              <p>Face recognition based attendance system for colleges.</p>
+              <div class="card-footer">
+                <span class="category orange">Machine Learning</span>
+              </div>
+              <button
+                class="button small primary detail-trigger"
+                data-title="Smart Attendance System"
+                data-detail="Student team: Karthik, Rahul. Status: Testing. Features include recognition, attendance reports, and export-ready summaries."
+              >
+                View Details
+              </button>
+            </div>
+          </article>
+          <article
+            class="project-card filter-item"
+            data-category="web"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=700&q=80"
+              alt="Students collaborating"
+            />
+            <div class="project-body">
+              <h3>Student Management System</h3>
+              <p>Manage student information, courses and academic records.</p>
+              <div class="card-footer">
+                <span class="category">Web Application</span>
+              </div>
+              <button
+                class="button small primary detail-trigger"
+                data-title="Student Management System"
+                data-detail="Student team: Rahul, Arun. Status: Stable demo. Features include course records, student profiles, and overview dashboards."
+              >
+                View Details
+              </button>
+            </div>
+          </article>
+          <article
+            class="project-card filter-item"
+            data-category="data"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=80"
+              alt="Data dashboard"
+            />
+            <div class="project-body">
+              <h3>Campus Insights</h3>
+              <p>
+                A dashboard that turns campus survey data into clear patterns.
+              </p>
+              <div class="card-footer">
+                <span class="category">Data Science</span>
+              </div>
+              <button
+                class="button small primary detail-trigger"
+                data-title="Campus Insights"
+                data-detail="A data storytelling project with visual summaries for student clubs and campus events."
+              >
+                View Details
+              </button>
+            </div>
+          </article>
+          <article
+            class="project-card filter-item"
+            data-category="mobile"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=700&q=80"
+              alt="Phone with mobile app"
+            />
+            <div class="project-body">
+              <h3>Study Buddy</h3>
+              <p>
+                A mobile-first planner for study goals and peer accountability.
+              </p>
+              <div class="card-footer">
+                <span class="category green">Mobile App</span>
+              </div>
+              <button
+                class="button small primary detail-trigger"
+                data-title="Study Buddy"
+                data-detail="A mobile app concept that helps students plan sessions and celebrate consistent progress."
+              >
+                View Details
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div class="brand footer-brand">
+          <span class="brand-mark">🎓</span>
+          <span>
+            <strong>Student Skill Hub</strong>
+            <small>Showcase Your Skills</small>
+          </span>
+        </div>
+        <p>Built for students who are ready to make their next idea visible.</p>
+      </div>
+      <div class="shell copyright">
+        © 2026 Student Skill Hub. A frontend-only student showcase.
+      </div>
+    </footer>
+    <div
+      class="modal"
+      id="detail-modal"
+      aria-hidden="true"
+    >
+      <div class="modal-card">
+        <button
+          class="modal-close"
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <span class="modal-kicker">Project details</span>
+        <h2 id="modal-title"></h2>
+        <p id="modal-detail"></p>
+        <a
+          class="button primary"
+          href="join.html"
+        >
+          Start a project →
+        </a>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>

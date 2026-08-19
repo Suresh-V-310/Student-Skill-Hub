@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Join Us | Student Skill Hub</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="index.html"
+      >
+        <span class="brand-mark">🎓</span>
+        <span>
+          <strong>Student Skill Hub</strong>
+          <small>Showcase Your Skills</small>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        aria-label="Open navigation"
+      >
+        ☰
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a
+          class="nav-cta active"
+          href="join.html"
+        >
+          ＋ Join Us
+        </a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">Your work deserves a home</p>
+        <h1>Join Student Skill Hub</h1>
+        <p>
+          Create a profile and make your skills, projects, and story visible.
+        </p>
+      </section>
+      <section class="content-section shell form-layout">
+        <div class="contact-info">
+          <h2>Make your next step visible.</h2>
+          <p>
+            Your profile is a simple starting point for connecting with peers,
+            sharing your work, and opening new opportunities.
+          </p>
+          <a
+            class="text-link"
+            href="about.html"
+          >
+            Learn more about the hub →
+          </a>
+        </div>
+        <form
+          class="form-card demo-form"
+          data-success="Profile created successfully!"
+        >
+          <div class="form-message"></div>
+          <div class="form-grid">
+            <div class="field full">
+              <label for="full-name">Full Name</label>
+              <input
+                id="full-name"
+                name="full-name"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="join-email">Email</label>
+              <input
+                id="join-email"
+                name="email"
+                type="email"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="department">Department</label>
+              <input
+                id="department"
+                name="department"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="year">Year</label>
+              <select
+                id="year"
+                name="year"
+                required
+              >
+                <option value="">Select year</option>
+                <option>First Year</option>
+                <option>Second Year</option>
+                <option>Third Year</option>
+                <option>Final Year</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="skills">Skills</label>
+              <input
+                id="skills"
+                name="skills"
+                placeholder="Python, UI design..."
+                required
+              />
+            </div>
+            <div class="field full">
+              <label for="about-yourself">About Yourself</label>
+              <textarea
+                id="about-yourself"
+                name="about"
+                required
+              ></textarea>
+            </div>
+          </div>
+          <button
+            class="button primary"
+            type="submit"
+          >
+            Create Profile →
+          </button>
+        </form>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div class="brand footer-brand">
+          <span class="brand-mark">🎓</span>
+          <span>
+            <strong>Student Skill Hub</strong>
+            <small>Showcase Your Skills</small>
+          </span>
+        </div>
+        <p>Built for students who are ready to make their next idea visible.</p>
+      </div>
+      <div class="shell copyright">
+        © 2026 Student Skill Hub. A frontend-only student showcase.
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

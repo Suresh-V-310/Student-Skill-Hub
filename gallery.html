@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <title>Gallery | Student Skill Hub</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="css/style.css"
+    />
+  </head>
+
+  <body>
+    <header class="site-header">
+      <a
+        class="brand"
+        href="index.html"
+      >
+        <span class="brand-mark">🎓</span>
+        <span>
+          <strong>Student Skill Hub</strong>
+          <small>Showcase Your Skills</small>
+        </span>
+      </a>
+      <button
+        class="menu-toggle"
+        aria-label="Open navigation"
+      >
+        ☰
+      </button>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a
+          class="active"
+          href="gallery.html"
+        >
+          Gallery
+        </a>
+        <a href="contact.html">Contact</a>
+        <a
+          class="nav-cta"
+          href="join.html"
+        >
+          ＋ Join Us
+        </a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow">See the work in context</p>
+        <h1>Student Gallery</h1>
+        <p>A visual snapshot of making, learning, and showing up together.</p>
+      </section>
+      <section class="content-section shell">
+        <div
+          class="filter-row"
+          data-filter-group="gallery"
+        >
+          <button
+            class="filter-button active"
+            data-filter="all"
+          >
+            All
+          </button>
+          <button
+            class="filter-button"
+            data-filter="events"
+          >
+            Events
+          </button>
+          <button
+            class="filter-button"
+            data-filter="projects"
+          >
+            Projects
+          </button>
+          <button
+            class="filter-button"
+            data-filter="workshops"
+          >
+            Workshops
+          </button>
+          <button
+            class="filter-button"
+            data-filter="hackathons"
+          >
+            Hackathons
+          </button>
+          <button
+            class="filter-button"
+            data-filter="activities"
+          >
+            College Activities
+          </button>
+        </div>
+        <div class="gallery-grid">
+          <button
+            class="gallery-item filter-item"
+            data-category="events"
+            data-gallery-index="0"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=900&q=85"
+              alt="Students at an event"
+            />
+          </button>
+          <button
+            class="gallery-item filter-item"
+            data-category="projects"
+            data-gallery-index="1"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85"
+              alt="Student working on a laptop"
+            />
+          </button>
+          <button
+            class="gallery-item filter-item"
+            data-category="workshops"
+            data-gallery-index="2"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85"
+              alt="Workshop collaboration"
+            />
+          </button>
+          <button
+            class="gallery-item filter-item"
+            data-category="hackathons"
+            data-gallery-index="3"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=85"
+              alt="Hackathon team working"
+            />
+          </button>
+          <button
+            class="gallery-item filter-item"
+            data-category="activities"
+            data-gallery-index="4"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85"
+              alt="Friends on campus"
+            />
+          </button>
+          <button
+            class="gallery-item filter-item"
+            data-category="projects"
+            data-gallery-index="5"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85"
+              alt="Developer workspace"
+            />
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <div class="brand footer-brand">
+          <span class="brand-mark">🎓</span>
+          <span>
+            <strong>Student Skill Hub</strong>
+            <small>Showcase Your Skills</small>
+          </span>
+        </div>
+        <p>Built for students who are ready to make their next idea visible.</p>
+      </div>
+      <div class="shell copyright">
+        © 2026 Student Skill Hub. A frontend-only student showcase.
+      </div>
+    </footer>
+    <div
+      class="modal lightbox"
+      id="gallery-modal"
+      aria-hidden="true"
+    >
+      <div class="modal-card">
+        <button
+          class="modal-close"
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <img
+          id="lightbox-image"
+          src=""
+          alt=""
+        />
+        <div class="modal-nav">
+          <button
+            class="button primary"
+            id="gallery-prev"
+          >
+            ← Previous
+          </button>
+          <button
+            class="button outline-light"
+            id="gallery-next"
+          >
+            Next →
+          </button>
+        </div>
+      </div>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
